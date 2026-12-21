@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arjit Agarwal · Research portfolio</title>
+<meta name="description" content="Research portfolio of Arjit Agarwal for the TU Delft PhD position Multi-Agent Systems for Human-Building Coordination.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M9 0v32' stroke='%23D64545' stroke-width='3'/%3E%3Cpath d='M14 10h14M14 16h14M14 22h10' stroke='%23102A43' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#profile">Skip to Profile</a>
+<div class="margin" aria-hidden="true"></div>
+<nav class="tabs" aria-label="Sections">
+<ol>
+<li><a href="#profile"><span>01</span>Profile</a></li>
+<li><a href="#motivation"><span>02</span>Motivation</a></li>
+<li><a href="#skills"><span>03</span>Technical skills</a></li>
+<li><a href="#fit"><span>04</span>Experience and fit</a></li>
+<li><a href="#work"><span>05</span>Selected work and code</a></li>
+<li><a href="#ai"><span>06</span>Use of AI</a></li>
+</ol>
+</nav>
+<div class="sheet">
+<header class="top">
+<div class="run"><span class="run-name">Arjit Agarwal</span><span>Research portfolio</span><span class="run-job">TU Delft job 4169 · Multi-Agent Systems for Human-Building Coordination</span></div>
+<div class="hero">
+<div class="hero-main">
+<h1>Agents that share a building have to tell the truth.</h1>
+<p class="lead">I built a small pilot where AI agents shared one thermostat. They said they were balancing both residents, but <mark>left one much colder, and 28 of 45 explanations said something false.</mark></p>
+<ul class="links">
+<li><a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot study on GitHub</a></li>
+<li><a href="https://github.com/Cynamide">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/arjitagarwal123">LinkedIn</a></li>
+</ul>
+</div>
+<aside class="notes" aria-label="Notes">
+<p><span class="ref">ref. pilot</span>BOPTEST house, two residents, five ways to control it, 14 day periods.</p>
+<p><span class="ref">ref. evidence</span>Each table row links to code, a paper or a repository where one is public.</p>
+</aside>
+</div>
+</header>
+<main>
+<section class="page" id="profile" aria-labelledby="profile-h">
+<p class="pno" aria-hidden="true"><span>p.</span>01</p>
+<h2 id="profile-h"><span class="h-no" aria-hidden="true">01</span>Profile</h2>
+<div class="schedule profile"><table><caption class="vh">Profile</caption><tbody>
+<tr><th scope="row">Master’s degree</th><td>Master of Computer Science</td></tr>
+<tr><th scope="row">Discipline</th><td>Computer Science</td></tr>
+<tr><th scope="row">University</th><td>North Carolina State University, USA (2025)</td></tr>
+<tr><th scope="row">Thesis title</th><td>No thesis. The degree was coursework only.</td></tr>
+<tr><th scope="row">Earliest start</th><td>As soon as possible</td></tr>
+</tbody></table></div>
+</section>
+<section class="page" id="motivation" aria-labelledby="motivation-h">
+<p class="pno" aria-hidden="true"><span>p.</span>02</p>
+<h2 id="motivation-h"><span class="h-no" aria-hidden="true">02</span>Motivation</h2>
+<div class="prose"><p>I use AI agents a lot when I write software. When I asked an agent why it had ignored an instruction, it sometimes gave me a reason that made sense, but I had no way to check if it was true. That matters even more when an agent helps make a decision that other people have to live with.</p>
+<p>A shared building is a good place to study this. People want different temperatures, the floor can take hours to warm up, and one decision affects everyone. I had never worked with buildings before, so I started with a small pilot in a simulated house. Separate agents speak for two residents and for energy, and a coordinator chooses the temperature. I check whether its explanations match what really happens in the house. The agents said they were balancing both residents, but they left one of them much colder. I read 45 of their explanations closely, and 28 of them said something false.</p>
+<p>I have also trained agents that compete with each other. Now I want to study how agents can cooperate when people disagree, and how they can learn from what people tell them. A simulation can only show part of that. I want to find out what happens when real occupants question an agent, and this project would let me do that in Zurich and Ticino.</p></div>
+</section>
+<section class="page" id="skills" aria-labelledby="skills-h">
+<p class="pno" aria-hidden="true"><span>p.</span>03</p>
+<h2 id="skills-h"><span class="h-no" aria-hidden="true">03</span>Technical skills</h2>
+<div class="schedule skills"><table role="table">
+<caption class="vh">Technical skills</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Language, framework, or tool</th><th scope="col" role="columnheader">Past project</th><th scope="col" role="columnheader">Evidence</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>Python</strong></th><td role="cell" data-label="Past project">I used it for the building pilot, both reinforcement learning projects and the test framework I built at Ciena.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot repository</a>; <a href="https://github.com/Cynamide/RL_Games">RL Games</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>Language model agents with structured output</strong></th><td role="cell" data-label="Past project">In the building pilot, every agent answers in a fixed JSON format that the code can check against the simulation.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot repository</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>BOPTEST and Docker</strong></th><td role="cell" data-label="Past project">The building pilot runs up to four copies of a simulated house with a heat pump and floor heating.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/ibpsa/project1-boptest">BOPTEST</a>; <a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot repository</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>NumPy and SciPy</strong></th><td role="cell" data-label="Past project">I used them to fit the electricity estimate that the pilot gives its agents, based on measurements from the simulator.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot repository</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>TensorFlow, Keras and OpenAI Gym</strong></th><td role="cell" data-label="Past project">I trained deep Q networks for a two player snake game and for the Lunar Lander environment.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/RL_Games">RL Games</a>; <a href="https://github.com/Cynamide/Lunar-lander">Lunar Lander</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>PyTorch and Hugging Face Transformers</strong></th><td role="cell" data-label="Past project">I fine tuned IndicBART to summarise Hindi news articles for a published paper.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://ceur-ws.org/Vol-3395/T6-5.pdf">FIRE 2022 paper</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>OpenCV, YOLOv4 and DeepSORT</strong></th><td role="cell" data-label="Past project">I used pretrained detection and tracking to record when people enter and leave areas of a store.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/customer_detection">Customer Detection</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>Claude API</strong></th><td role="cell" data-label="Past project">I built tools for the QuiverAI chat, which creates and edits graphics, and refined its main prompts.</td><td role="cell" class="ev" data-label="Evidence">Private company code</td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>Embeddings, vector search and LangChain</strong></th><td role="cell" data-label="Past project">I built RAGFlow, which finds relevant passages in uploaded documents and passes them to a language model.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/llm-context-chatbot">RAGFlow</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>Go and PostgreSQL</strong></th><td role="cell" data-label="Past project">I built the LocalEval backend, which runs and grades model written code and stores the results.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/go-exec-sandbox">LocalEval</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>TypeScript, React and ReactFlow</strong></th><td role="cell" data-label="Past project">I built the event tree editor for OpenPRA, a platform for nuclear risk researchers at NC State.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/openpra-org/openpra-monorepo">OpenPRA</a>; <a href="https://github.com/openpra-org/openpra-monorepo/commit/e2fadcebc4b0596c3ae8cfe69aee7049903fadda">one of my 2024 commits</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Language, framework, or tool"><strong>Jenkins, Kubernetes, Helm and Grafana</strong></th><td role="cell" data-label="Past project">I used them at Ciena to deploy networking software, test it automatically and monitor the results.</td><td role="cell" class="ev" data-label="Evidence">Private company code</td></tr>
+</tbody></table></div>
+</section>
+<section class="page" id="fit" aria-labelledby="fit-h">
+<p class="pno" aria-hidden="true"><span>p.</span>04</p>
+<h2 id="fit-h"><span class="h-no" aria-hidden="true">04</span>Experience and fit</h2>
+<div class="schedule fit"><table role="table">
+<caption class="vh">Experience and fit</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Requirement or research activity</th><th scope="col" role="columnheader">Experience and contribution</th><th scope="col" role="columnheader">Evidence</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Multi agent systems and agentic AI.</strong> A building serves people with different needs, so their agents must reach one shared decision.</th><td role="cell" data-label="Experience and contribution">I designed a pilot study in which agents for two residents and energy advise a coordinator. I compared them with a single model and two simple controllers.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot repository</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Traceable and explainable proposals.</strong> People can only question a decision when the reasons they are given are true.</th><td role="cell" data-label="Experience and contribution">I checked the facts and predictions in each explanation against the simulation. I also removed stated reasons to see whether the decision changed.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot repository</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Building simulation.</strong> It lets us test agents safely before they affect people in real buildings.</th><td role="cell" data-label="Experience and contribution">I ran the pilot in BOPTEST, an existing physics based simulator. It models a house with a heat pump and floor heating. This is my first building project.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/ibpsa/project1-boptest">BOPTEST</a>; <a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot repository</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Reinforcement learning.</strong> Agents need to learn from the results of earlier decisions.</th><td role="cell" data-label="Experience and contribution">I trained a deep Q network through self play for a two player game and placed second at Shaastra 2022. I also trained a lunar lander agent.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/RL_Games">RL Games</a>; <a href="https://github.com/Cynamide/Lunar-lander">Lunar Lander</a>; <a href="https://coursera.org/share/5f2b2e39b21fc68ac4062f08ad6e87d3">RL Specialization</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Research questions and experiments.</strong> A plan fixed in advance stops me from picking the results that look best.</th><td role="cell" data-label="Experience and contribution">I fixed the pilot's question, measures and test periods before the final run. I also ran the training and evaluation for a published paper on Hindi summarisation.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/ai-agents-shared-thermostat/blob/main/PLAN.md">Pilot plan</a>; <a href="https://ceur-ws.org/Vol-3395/T6-5.pdf">FIRE 2022 paper</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Machine learning workflows.</strong> A prototype needs models that can be trained, tested and run repeatedly.</th><td role="cell" data-label="Experience and contribution">I built LocalEval, which runs model written code in isolated containers, grades it and stores each run. I also trained an image segmentation model in TensorFlow.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/go-exec-sandbox">LocalEval</a>; <a href="https://github.com/Cynamide/Image-Segmentation">Image Segmentation</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Software engineering practice.</strong> Several research groups will need to run and trust the same prototype.</th><td role="cell" data-label="Experience and contribution">I built automated regression tests with Python and Jenkins at Ciena. They cut manual testing by about 70%. My own projects use version control, tests and containers.</td><td role="cell" class="ev" data-label="Evidence">Ciena code is private; <a href="https://github.com/Cynamide/go-exec-sandbox">LocalEval</a> shows my tests</td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Work across disciplines.</strong> The project combines AI, building systems, structural sensing and decision making.</th><td role="cell" data-label="Experience and contribution">I built software for nuclear risk researchers at NC State, first as a research assistant in 2024 and later full time. My event tree editor shows how accidents could develop.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/openpra-org/openpra-monorepo">OpenPRA</a>; <a href="https://github.com/openpra-org/openpra-monorepo/commit/e2fadcebc4b0596c3ae8cfe69aee7049903fadda">one of my 2024 commits</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Research with people.</strong> Occupants must find the agents useful, and only they can tell us that.</th><td role="cell" data-label="Experience and contribution">I interviewed users and took part in usability sessions for a course project at NC State. I have not studied how people work with AI agents.</td><td role="cell" class="ev" data-label="Evidence">Course project, no public link</td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Knowledge graphs.</strong> They can connect rooms, sensors, past decisions and preferences in a form that agents can trace.</th><td role="cell" data-label="Experience and contribution">I have no prior experience. The closest is RAGFlow, where I built retrieval that gives a language model relevant passages from uploaded documents.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/llm-context-chatbot">RAGFlow</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Requirement or research activity"><strong>Structural sensing.</strong> It can show how people use a building without asking them all the time.</th><td role="cell" data-label="Experience and contribution">I have no prior experience with structural sensing. The closest is a hackathon project that uses video to record when people enter and leave areas of a store.</td><td role="cell" class="ev" data-label="Evidence"><a href="https://github.com/Cynamide/customer_detection">Customer Detection</a></td></tr>
+</tbody></table></div>
+</section>
+<section class="page" id="work" aria-labelledby="work-h">
+<p class="pno" aria-hidden="true"><span>p.</span>05</p>
+<h2 id="work-h"><span class="h-no" aria-hidden="true">05</span>Selected work and code</h2>
+<div class="schedule work"><table role="table">
+<caption class="vh">Selected work and code</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Project or publication</th><th scope="col" role="columnheader">Individual contribution</th><th scope="col" role="columnheader">Link to work or code</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>Agents that share a thermostat (pilot study, 2026)</strong></th><td role="cell" data-label="Individual contribution">I chose the question and design. The agents left one resident much colder, and 28 of 45 explanations said something false. AI tools helped me write the code.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://github.com/Cynamide/ai-agents-shared-thermostat">Pilot repository</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>Abstractive Text Summarization for Hindi Language using IndicBART (FIRE 2022)</strong></th><td role="cell" data-label="Individual contribution">I cleaned the data, fine tuned IndicBART and evaluated it. Soham Naik helped write the paper, which lists us as equal contributors.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://ceur-ws.org/Vol-3395/T6-5.pdf">FIRE 2022 paper</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>RL Games, second place at Shaastra 2022</strong></th><td role="cell" data-label="Individual contribution">I adapted a public deep Q network notebook, wrote the board representation, shaped the reward and trained one policy through self play.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://github.com/Cynamide/RL_Games">RL Games</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>Lunar Lander</strong></th><td role="cell" data-label="Individual contribution">I implemented deep Q learning in TensorFlow. The trained agent averaged 257 points over 100 episodes. The task counts as solved at 200.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://github.com/Cynamide/Lunar-lander">Lunar Lander</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>Event tree editor for OpenPRA</strong></th><td role="cell" data-label="Individual contribution">I built the editor and its backend routes as a research assistant in 2024, then returned to the team full time in 2025.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://github.com/openpra-org/openpra-monorepo">OpenPRA</a>; <a href="https://github.com/openpra-org/openpra-monorepo/commit/e2fadcebc4b0596c3ae8cfe69aee7049903fadda">one of my 2024 commits</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>LocalEval</strong></th><td role="cell" data-label="Individual contribution">I built a backend that runs model written code in isolated containers and grades it, with a web interface for comparing runs.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://github.com/Cynamide/go-exec-sandbox">LocalEval</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>Customer Detection (Tractor Supply hackathon)</strong></th><td role="cell" data-label="Individual contribution">I added code to public YOLOv4 and DeepSORT projects that records when each person enters and leaves areas of a store.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://github.com/Cynamide/customer_detection">Customer Detection</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>RAGFlow</strong></th><td role="cell" data-label="Individual contribution">I built the document upload, search and chat. The language model receives relevant passages from the files a user uploads.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://github.com/Cynamide/llm-context-chatbot">RAGFlow</a></td></tr>
+<tr role="row"><th scope="row" role="rowheader" data-label="Project or publication"><strong>QuiverAI chat (private code)</strong></th><td role="cell" data-label="Individual contribution">I built tools for an AI chat that creates and edits graphics, and refined its prompts. RAGFlow is the closest public example.</td><td role="cell" class="ev" data-label="Link to work or code"><a href="https://github.com/Cynamide/llm-context-chatbot">RAGFlow</a></td></tr>
+</tbody></table></div><figure class="fig">
+<img src="assets/img/pilot-comfort.png" width="2000" height="980" loading="lazy" decoding="async"
+ alt="Dot chart of the pilot runs in January and April. Under every AI setup, resident B was further from their comfortable range than resident A. In January B averaged 1.95 °C outside the range with one AI, 1.85 with four agents and 2.43 with four agents that talk, while A stayed between 0.14 and 0.38.">
+<figcaption><span class="fig-no">Fig. 1</span>How far residents A and B were from their comfortable range while home, for every pilot run in January and April. Lower is better. From the <a href="https://github.com/Cynamide/ai-agents-shared-thermostat">pilot repository</a>.</figcaption>
+</figure>
+</section>
+<section class="page" id="ai" aria-labelledby="ai-h">
+<p class="pno" aria-hidden="true"><span>p.</span>06</p>
+<h2 id="ai-h"><span class="h-no" aria-hidden="true">06</span>Use of AI</h2>
+<div class="prose"><p>An AI assistant helped me write the pilot’s code and edit the texts on this page. I chose the question and the design of the pilot with its help, and I checked the results myself.</p></div>
+</section>
+</main>
+<footer class="foot"><span>Arjit Agarwal</span><span>Last updated December 2026</span></footer>
+</div>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window))return;
+  var links={};document.querySelectorAll('.tabs a').forEach(function(a){links[a.hash.slice(1)]=a;});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;
+    Object.keys(links).forEach(function(k){links[k].removeAttribute('aria-current');});
+    var a=links[e.target.id];if(a)a.setAttribute('aria-current','true');
+  });},{rootMargin:'-25% 0px -65% 0px'});
+  document.querySelectorAll('main .page').forEach(function(s){io.observe(s);});
+  if(!document.querySelector('.tabs a[aria-current]')&&links.profile)links.profile.setAttribute('aria-current','true');
+})();
+</script>
+</body>
+</html>
